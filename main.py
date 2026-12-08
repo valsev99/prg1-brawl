@@ -127,6 +127,7 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
         for_rodeman = random.randint (1, 10)
         if for_rodeman == 1:
             print("attacken lyckades spelare 1 van")
+            spelare2_liv - 100
         else:
             print("attacken mislyckades")
 
@@ -277,6 +278,7 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
         for_rodeman2 = random.randint (1, 10)
         if for_rodeman2 == 1:
             print("attacken lyckades spelare 1 van")
+            spelare1_liv - 100
         else:
             print("attacken mislyckades")
 
