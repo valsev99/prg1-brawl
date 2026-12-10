@@ -1,4 +1,14 @@
 
+
+def läs_int(prompt="Ange ett heltal: "):
+    while True:
+        try:
+            return int(input(prompt))
+        except ValueError:
+            print("Inte ett heltal. Försök igen.")
+
+
+ninja_val2 = 13123
 ninja_val1 = 13
 
 import random
@@ -8,7 +18,7 @@ spelare1_liv = 100
 spelare2_liv = 100
 
 
-Karaktär = int(input(print(""""
+Karaktär = int(läs_int(print(""""
 
 Spelare 1 välg din karaktär
 
@@ -31,7 +41,7 @@ if Karaktär == 4:
     Spelare1 = ("Joaquín")
 
 
-Karaktär = int(input(print(""""
+Karaktär = int(läs_int(print(""""
 
 Spelare 2 välg din karaktär
 
@@ -54,8 +64,8 @@ if Karaktär == 4:
     Spelare2 = ("Joaquín")
 
 vem_ska_starta = random.randint(1, 2)
-if vem_ska_starta == 1: start_val = input(print("Okej spelare 1 är "+ Spelare1 + " och spelare 2 är "+ Spelare2 +" klicka 1 för att starta spelare spelare 1 startar"))
-else: start_val = input(print("Okej spelare 1 är "+ Spelare1 + " och spelare 2 är "+ Spelare2 +" klicka 2 för att starta spelare spelare 2 startar"))
+if vem_ska_starta == 1: start_val = str(läs_int(print("Okej spelare 1 är "+ Spelare1 + " och spelare 2 är "+ Spelare2 +" klicka 1 för att starta spelare spelare 1 startar")))
+else: start_val = str(läs_int(print("Okej spelare 1 är "+ Spelare1 + " och spelare 2 är "+ Spelare2 +" klicka 2 för att starta spelare spelare 2 startar")))
 while spelare1_liv >= 0 and spelare2_liv >= 0:
 
     if start_val == "1":
@@ -63,11 +73,11 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
 
             
             if Spelare1 == "Ninja": 
-                ninja_val1 = input(print("""
+                ninja_val1 = str(läs_int(print("""
                 välj din attack
     klicka 1 för Ninja spark 20-40 skada
     klicka 2 för Kassta kastkärnor 50% att pricka och 30-80 skada
-    klicka 3 för Ninja GO 25% chans att lyckas och 85 skada"""))
+    klicka 3 för Ninja GO 25% chans att lyckas och 85 skada""")))
 
     #NINJAN
 
@@ -98,21 +108,17 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
                                 
                             else:
                                     spelare2_liv -= 85
-                                    print("""
-                                    
-                                    attacken lyckades do tog 85 skada
-                                    spelare 2 har """ + str(spelare2_liv) + """ liv kvar
-                                    """)
+                                    print("attacken lyckades do tog 85 skada spelare 2 har " + str(spelare2_liv) + " liv kvar")
 
             #GANGSTER
             skada_slåmedhand = 400
             Gangster_val_attack=233
             if Spelare1 == "Gangster":
-                Gangster_val_attack = input(print("""
+                Gangster_val_attack = str(läs_int(print("""
                             Välj din attack
             klicka 1 för slå med machete 75% chans at lyckas 30-45 skada
             klicka 2 för ring roadman 10% chans att lyckas 100 skada
-            klicka 3 för slå med hand 15-30 skada"""))
+            klicka 3 för slå med hand 15-30 skada""")))
 
                 
                 if Gangster_val_attack == "1":
@@ -144,15 +150,16 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
 
             stormtroper_val=333
             if Spelare1 == "stormtroper": 
-                        stormtroper_val = input(print("""
+                        stormtroper_val = str(läs_int(print("""
                         välj din attack
             klicka 1 för att sjuta du har 1 i 100 att pricka
-            klicka 2 för att ge up"""))
+            klicka 2 för att ge up""")))
 
             if stormtroper_val == "1":
                 stormtroper_chans = random.randint (1, 100)
                 if stormtroper_chans == 67:
                     print("Du lyckades pricka du van")
+                    spelare2_liv -= 10000
                 else:
                     print("Du missade")
 
@@ -162,6 +169,7 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
                     print("du försökte sjuta dig själv men du missa så du är fortfarande inne")
                 else:
                     print("du gav up")
+                    spelare1_liv -= 1000
 
 
             #JOAQIM
@@ -176,11 +184,11 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
 
 
             if Spelare1 == "Joaquín":
-                joaquin_attack_val = input(print("""
+                joaquin_attack_val = str(läs_int(print("""
                     välj din attack
             klicka 1 för att slå med armbågen 20-40 skada
             klicka 2 för att kassta stark sås 50% chans att lyckas 40-60 skada
-            klicka 3 för att hoppa från en byggnad med armbågen 25% chans att lyckas 45-100 skada"""))
+            klicka 3 för att hoppa från en byggnad med armbågen 25% chans att lyckas 45-100 skada""")))
                 if joaquin_attack_val == "1":
                     joaquin_armbåg_skada = random.randint (20, 40)
                     spelare2_liv -= joaquin_armbåg_skada
@@ -215,14 +223,14 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
     elif start_val == "2":
 
             if Spelare2 == "Ninja": 
-                    ninja_val2 = input(print("""
+                    ninja_val2 = str(läs_int(print("""
                     välj din attack
         klicka 1 för Ninja spark 20-40 skada
         klicka 2 för Kassta kastkärnor 50% att pricka och 30-80 skada
-        klicka 3 för Ninja GO 25% chans att lyckas och 85 skada"""))
+        klicka 3 för Ninja GO 25% chans att lyckas och 85 skada""")))
 
             #NINJAN
-            ninja_val2 = 13123
+            
             skada_ninja_kastkärnor2 = 13123
             skada_ninja_spark2 = 14913
 
@@ -247,24 +255,19 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
                             for_ninjaGO2 = random.randint (1, 4)
                             if for_ninjaGO2 != 4:
                                 print("attacken misslyckades")
-                                
                             else:
                                 spelare1_liv -= 85
-                                print("""
-                                
-                                attacken lyckades do tog 85 skada
-                                spelare 1 har """ + str(spelare1_liv) + """ liv kvar
-                                """)
+                                print("attacken lyckades do tog 85 skada spelare 1 har " + str(spelare1_liv) + " liv kvar")
 
             #GANGSTER
             skada_slåmedhand2 = 400
             Gangster_val_attack2=233
             if Spelare2 == "Gangster":
-                Gangster_val_attack2 = input(print("""
+                Gangster_val_attack2 = str(läs_int(print("""
                             Välj din attack
             klicka 1 för slå med machete 75% chans at lyckas 30-45 skada
             klicka 2 för ring roadman 10% chans att lyckas 100 skada
-            klicka 3 för slå med hand 15-30 skada"""))
+            klicka 3 för slå med hand 15-30 skada""")))
 
                 
                 if Gangster_val_attack2 == "1":
@@ -296,15 +299,16 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
 
             stormtroper_val2=333
             if Spelare2 == "stormtroper": 
-                        stormtroper_val2 = input(print("""
+                        stormtroper_val2 = str(läs_int(print("""
                         välj din attack
             klicka 1 för att sjuta du har 1 i 100 att pricka
-            klicka 2 för att ge up"""))
+            klicka 2 för att ge up""")))
 
             if stormtroper_val2 == "1":
                 stormtroper_chans2 = random.randint (1, 100)
                 if stormtroper_chans2 == 67:
                     print("Du lyckades pricka du van")
+                    spelare1_liv -= 1000
                 else:
                     print("Du missade")
 
@@ -314,6 +318,7 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
                     print("du försökte sjuta dig själv men du missa så du är fortfarande inne")
                 else:
                     print("du gav up")
+                    spelare2_liv -= 1000
 
 
             #JOAQIM
@@ -328,11 +333,11 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
 
 
             if Spelare2 == "Joaquín":
-                joaquin_attack_val2 = input(print("""
+                joaquin_attack_val2 = str(läs_int(print("""
                     välj din attack
             klicka 1 för att slå med armbågen 20-40 skada
             klicka 2 för att kassta stark sås 50% chans att lyckas 40-60 skada
-            klicka 3 för att hoppa från en byggnad med armbågen 25% chans att lyckas 45-100 skada"""))
+            klicka 3 för att hoppa från en byggnad med armbågen 25% chans att lyckas 45-100 skada""")))
                 if joaquin_attack_val2 == "1":
                     joaquin_armbåg_skada2 = random.randint (20, 40)
                     spelare1_liv -= joaquin_armbåg_skada2
@@ -359,4 +364,8 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
                     
             start_val = "1"
 
-print("Du dog")
+print(""" 
+
+                      Game Over                             
+                      
+                                                                """)
