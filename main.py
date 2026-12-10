@@ -366,6 +366,6 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
 
 print(""" 
 
-                      Game Over                             
+                         Game Over                             
                       
                                                                 """)
