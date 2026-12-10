@@ -214,149 +214,149 @@ while spelare1_liv >= 0 and spelare2_liv >= 0:
 
     elif start_val == "2":
 
-        if Spelare2 == "Ninja": 
-                ninja_val2 = input(print("""
-                välj din attack
-    klicka 1 för Ninja spark 20-40 skada
-    klicka 2 för Kassta kastkärnor 50% att pricka och 30-80 skada
-    klicka 3 för Ninja GO 25% chans att lyckas och 85 skada"""))
-
-        #NINJAN
-        #ninja_val2 = 13123
-        skada_ninja_kastkärnor2 = 13123
-        skada_ninja_spark2 = 14913
-
-                    
-        if ninja_val2 == "1":
-                        skada_ninja_spark2 = random.randint (20, 40)
-                        spelare1_liv -= skada_ninja_spark2
-                        print((f"du tog {skada_ninja_spark2} skada på spelare 1 har {spelare1_liv} liv kvar"))
-
-
-        if ninja_val2 == "2":
-                        for_ninja_kastkärnor2 = random.randint (1, 2)
-                        if for_ninja_kastkärnor2 == 1:
-                            print("attacken mislyckades")
-                        if for_ninja_kastkärnor2 == 2:
-                            skada_ninja_kastkärnor2 = random.randint (30, 80)
-                            spelare1_liv -= skada_ninja_kastkärnor2
-                            print(f"attacken lyckades du tog {skada_ninja_kastkärnor2} skada spelare 2 har {spelare1_liv} liv kvar")
-
-
-        if ninja_val2 == "3":
-                        for_ninjaGO2 = random.randint (1, 4)
-                        if for_ninjaGO2 != 4:
-                            print("attacken misslyckades")
-                            
-                        else:
-                            spelare1_liv -= 85
-                            print("""
-                            
-                            attacken lyckades do tog 85 skada
-                            spelare 1 har """ + str(spelare1_liv) + """ liv kvar
-                            """)
-
-        #GANGSTER
-        skada_slåmedhand2 = 400
-        Gangster_val_attack2=233
-        if Spelare2 == "Gangster":
-            Gangster_val_attack2 = input(print("""
-                        Välj din attack
-        klicka 1 för slå med machete 75% chans at lyckas 30-45 skada
-        klicka 2 för ring roadman 10% chans att lyckas 100 skada
-        klicka 3 för slå med hand 15-30 skada"""))
-
-            
-            if Gangster_val_attack2 == "1":
-                for_gangster_machete2 = random.randint (1,4)
-                if for_gangster_machete2 == 1:
-                    print("attacken misslyckades")
-                else:
-                    gangster_machete_skada2 = random.randint (30, 45)
-                    spelare1_liv -= gangster_machete_skada2
-                    print("attacken lyckades du tog " + str(gangster_machete_skada2) + " skada spelare 1 har " + str(spelare1_liv) + " kvar")
-
-
-        if Gangster_val_attack2 == "2":
-            for_rodeman2 = random.randint (1, 10)
-            if for_rodeman2 == 1:
-                print("attacken lyckades spelare 1 van")
-                spelare1_liv - 100
-            else:
-                print("attacken mislyckades")
-
-
-        if Gangster_val_attack2 == "3":
-            skada_slåmedhand2 = random.randint (15, 30)
-            spelare2_liv -= skada_slåmedhand2
-            print((f"du tog {skada_slåmedhand2} spelare 1 har {spelare1_liv} liv kvar"))
-
-
-        #STROMTROPER
-
-        stormtroper_val2=333
-        if Spelare2 == "stormtroper": 
-                    stormtroper_val2 = input(print("""
+            if Spelare2 == "Ninja": 
+                    ninja_val2 = input(print("""
                     välj din attack
-        klicka 1 för att sjuta du har 1 i 100 att pricka
-        klicka 2 för att ge up"""))
+        klicka 1 för Ninja spark 20-40 skada
+        klicka 2 för Kassta kastkärnor 50% att pricka och 30-80 skada
+        klicka 3 för Ninja GO 25% chans att lyckas och 85 skada"""))
 
-        if stormtroper_val2 == "1":
-            stormtroper_chans2 = random.randint (1, 100)
-            if stormtroper_chans2 == 67:
-                print("Du lyckades pricka du van")
-            else:
-                print("Du missade")
+            #NINJAN
+            ninja_val2 = 13123
+            skada_ninja_kastkärnor2 = 13123
+            skada_ninja_spark2 = 14913
 
-        elif stormtroper_val2 == "2":
-            ge_up_stormtruper2 = random.randint (1, 2)
-            if ge_up_stormtruper2 == 1:
-                print("du försökte sjuta dig själv men du missa så du är fortfarande inne")
-            else:
-                print("du gav up")
+                        
+            if ninja_val2 == "1":
+                            skada_ninja_spark2 = random.randint (20, 40)
+                            spelare1_liv -= skada_ninja_spark2
+                            print((f"du tog {skada_ninja_spark2} skada på spelare 1 har {spelare1_liv} liv kvar"))
 
 
-        #JOAQIM
+            if ninja_val2 == "2":
+                            for_ninja_kastkärnor2 = random.randint (1, 2)
+                            if for_ninja_kastkärnor2 == 1:
+                                print("attacken mislyckades")
+                            if for_ninja_kastkärnor2 == 2:
+                                skada_ninja_kastkärnor2 = random.randint (30, 80)
+                                spelare1_liv -= skada_ninja_kastkärnor2
+                                print(f"attacken lyckades du tog {skada_ninja_kastkärnor2} skada spelare 2 har {spelare1_liv} liv kvar")
 
 
-        joaquin_armbåghopp_skada2 = 113
-        joaquin_armbåg_skada2 = 222
-        joaquin_attack_val2 = 444
-        joaquin_sås_skada2 = 13
-        for_joaquin_armbågehopp2 = 123
-        for_joaquin_sås2 = 123123
+            if ninja_val2 == "3":
+                            for_ninjaGO2 = random.randint (1, 4)
+                            if for_ninjaGO2 != 4:
+                                print("attacken misslyckades")
+                                
+                            else:
+                                spelare1_liv -= 85
+                                print("""
+                                
+                                attacken lyckades do tog 85 skada
+                                spelare 1 har """ + str(spelare1_liv) + """ liv kvar
+                                """)
 
+            #GANGSTER
+            skada_slåmedhand2 = 400
+            Gangster_val_attack2=233
+            if Spelare2 == "Gangster":
+                Gangster_val_attack2 = input(print("""
+                            Välj din attack
+            klicka 1 för slå med machete 75% chans at lyckas 30-45 skada
+            klicka 2 för ring roadman 10% chans att lyckas 100 skada
+            klicka 3 för slå med hand 15-30 skada"""))
 
-        if Spelare2 == "Joaquín":
-            joaquin_attack_val2 = input(print("""
-                välj din attack
-        klicka 1 för att slå med armbågen 20-40 skada
-        klicka 2 för att kassta stark sås 50% chans att lyckas 40-60 skada
-        klicka 3 för att hoppa från en byggnad med armbågen 25% chans att lyckas 45-100 skada"""))
-            if joaquin_attack_val2 == "1":
-                joaquin_armbåg_skada2 = random.randint (20, 40)
-                spelare1_liv -= joaquin_armbåg_skada2
-                print("Du tog " + str(joaquin_armbåg_skada2) + " skada på spelare 1 har " + str(spelare1_liv) + " liv kvar")
-
-
-        if joaquin_attack_val2 == "2":
-                for_joaquin_sås2 = random.randint (1, 2)
-                if for_joaquin_sås2 == 1:
-                    print("attacken misslyckades")
-                else:
-                    joaquin_sås_skada2 = random.randint (40, 60)
-                    spelare1_liv -= joaquin_sås_skada2
-                    print("du tog " + str(joaquin_sås_skada2) + " skada på sperare 1 har " + str(spelare1_liv) + " liv kvar")
-
-        if joaquin_attack_val2 == "3":
-            for_joaquin_armbågehopp2 = random.randint (1, 4)
-            if for_joaquin_armbågehopp != 1:
-                            print("Attacken Misllyckades")
-            else:
-                joaquin_armbåghopp_skada2 = random.randint (45, 100)
-                spelare1_liv -= joaquin_armbåghopp_skada2
-                print("Du tog " + str(joaquin_armbåghopp_skada2) + " skada på spelare 1 har " + str(spelare1_liv) + " liv kvar")
                 
-        start_val = "1"
+                if Gangster_val_attack2 == "1":
+                    for_gangster_machete2 = random.randint (1,4)
+                    if for_gangster_machete2 == 1:
+                        print("attacken misslyckades")
+                    else:
+                        gangster_machete_skada2 = random.randint (30, 45)
+                        spelare1_liv -= gangster_machete_skada2
+                        print("attacken lyckades du tog " + str(gangster_machete_skada2) + " skada spelare 1 har " + str(spelare1_liv) + " kvar")
+
+
+            if Gangster_val_attack2 == "2":
+                for_rodeman2 = random.randint (1, 10)
+                if for_rodeman2 == 1:
+                    print("attacken lyckades spelare 1 van")
+                    spelare1_liv - 100
+                else:
+                    print("attacken mislyckades")
+
+
+            if Gangster_val_attack2 == "3":
+                skada_slåmedhand2 = random.randint (15, 30)
+                spelare2_liv -= skada_slåmedhand2
+                print((f"du tog {skada_slåmedhand2} spelare 1 har {spelare1_liv} liv kvar"))
+
+
+            #STROMTROPER
+
+            stormtroper_val2=333
+            if Spelare2 == "stormtroper": 
+                        stormtroper_val2 = input(print("""
+                        välj din attack
+            klicka 1 för att sjuta du har 1 i 100 att pricka
+            klicka 2 för att ge up"""))
+
+            if stormtroper_val2 == "1":
+                stormtroper_chans2 = random.randint (1, 100)
+                if stormtroper_chans2 == 67:
+                    print("Du lyckades pricka du van")
+                else:
+                    print("Du missade")
+
+            elif stormtroper_val2 == "2":
+                ge_up_stormtruper2 = random.randint (1, 2)
+                if ge_up_stormtruper2 == 1:
+                    print("du försökte sjuta dig själv men du missa så du är fortfarande inne")
+                else:
+                    print("du gav up")
+
+
+            #JOAQIM
+
+
+            joaquin_armbåghopp_skada2 = 113
+            joaquin_armbåg_skada2 = 222
+            joaquin_attack_val2 = 444
+            joaquin_sås_skada2 = 13
+            for_joaquin_armbågehopp2 = 123
+            for_joaquin_sås2 = 123123
+
+
+            if Spelare2 == "Joaquín":
+                joaquin_attack_val2 = input(print("""
+                    välj din attack
+            klicka 1 för att slå med armbågen 20-40 skada
+            klicka 2 för att kassta stark sås 50% chans att lyckas 40-60 skada
+            klicka 3 för att hoppa från en byggnad med armbågen 25% chans att lyckas 45-100 skada"""))
+                if joaquin_attack_val2 == "1":
+                    joaquin_armbåg_skada2 = random.randint (20, 40)
+                    spelare1_liv -= joaquin_armbåg_skada2
+                    print("Du tog " + str(joaquin_armbåg_skada2) + " skada på spelare 1 har " + str(spelare1_liv) + " liv kvar")
+
+
+            if joaquin_attack_val2 == "2":
+                    for_joaquin_sås2 = random.randint (1, 2)
+                    if for_joaquin_sås2 == 1:
+                        print("attacken misslyckades")
+                    else:
+                        joaquin_sås_skada2 = random.randint (40, 60)
+                        spelare1_liv -= joaquin_sås_skada2
+                        print("du tog " + str(joaquin_sås_skada2) + " skada på sperare 1 har " + str(spelare1_liv) + " liv kvar")
+
+            if joaquin_attack_val2 == "3":
+                for_joaquin_armbågehopp2 = random.randint (1, 4)
+                if for_joaquin_armbågehopp != 1:
+                                print("Attacken Misllyckades")
+                else:
+                    joaquin_armbåghopp_skada2 = random.randint (45, 100)
+                    spelare1_liv -= joaquin_armbåghopp_skada2
+                    print("Du tog " + str(joaquin_armbåghopp_skada2) + " skada på spelare 1 har " + str(spelare1_liv) + " liv kvar")
+                    
+            start_val = "1"
 
 print("Du dog")

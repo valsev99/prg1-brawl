@@ -6,19 +6,26 @@
 
 ## To Do
 
-#### fixa när man dör
-<!-- id: task-1796721639265-193 -->
+#### fixa så det inte krachar när man skriver fel
+<!-- id: task-1796894862078-326 -->
+<!-- priority: high -->
+<!-- workload: easy -->
 
 ## In Progress
 
+## Done
+
 #### fixa buggar
 <!-- id: task-1796721627865-162 -->
-
-## Done
+<!-- priority: critical -->
+<!-- workload: hard -->
 
 #### Forka repot
 <!-- id: task-1793100000000-0 -->
 forka och klona repot, öppna det i VS Code
+
+#### fixa när man dör
+<!-- id: task-1796721639265-193 -->
 
 #### Krav: readme och faserna
 <!-- id: task-1793100000006-6 -->
